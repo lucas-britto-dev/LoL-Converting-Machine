@@ -1,0 +1,181 @@
+@font-face {
+  font-family: "League";
+  src: url("fontes/League.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "League";
+  color: #c99e41;
+  background-color: #03101b;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-image: url("img/newest-league-of-legends-2020-preseason-wallpaper-in-high-v0-in73r6sbixz31.jpg");
+  background-size: cover;
+  opacity: 0.4;
+  z-index: -1;
+  filter: blur(1px);
+}
+
+ul {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.botao {
+  padding: 12px;
+  border: solid #c99e41 2px;
+  border-radius: 16px;
+  font-size: 20px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  background-color: #03101b;
+  font-family: "League";
+  color: #c99e41;
+}
+
+a {
+  text-decoration: none;
+  color: #c99e41;
+}
+
+.botao:hover {
+  color: #2bd5ff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+  text-shadow: 0 0 10px #2bd5ff;
+}
+
+.botao::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(62, 255, 229, 0.3) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-20deg);
+  transition: all 0.5s ease;
+  z-index: -10;
+}
+
+.botao:hover::after {
+  left: 125%;
+}
+
+.brilho {
+  color: #c99e41;
+  text-shadow: 0 0 10px #c99e41;
+}
+
+/* Index */
+
+#tela_index {
+  padding: 80px;
+  width: 50%;
+  height: 450px;
+  background-color: #03101b;
+  border: solid 2px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  text-align: center;
+  box-shadow: 0 0 10px #c99e41;
+}
+
+#titulo_index {
+  font-size: 50px;
+}
+
+/* Index */
+
+/* Navbar */
+
+header {
+  background-color: #03101b;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 10px;
+  border-bottom: solid #c99e41 2px;
+  box-shadow: 0 0 10px #c99e41;
+}
+
+.button_navbar {
+  margin-left: 20px;
+  font-size: 16px;
+}
+
+/* Navbar */
+
+.section_geral {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  width: 80%;
+}
+
+.div_conversao {
+  background-color: #03101b;
+  width: 40%;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 100px;
+  border: solid #c99e41 2px;
+  border-radius: 32px;
+  box-shadow: 0 0 10px #c99e41;
+}
+
+input {
+  border: 2px solid #c99e41;
+  background-color: #03101b;
+  color: #c99e41;
+  font-size: 16px;
+  font-family: "Ubuntu";
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 16px;
+  outline: none;
+}
+
+.div_resultado {
+  background-color: #03101b;
+  width: 40%;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 100px;
+  border: solid #c99e41 2px;
+  border-radius: 32px;
+  box-shadow: 0 0 10px #c99e41;
+}
+
+.resposta {
+  font-family: "Ubuntu";
+  font-weight: 700;
+  font-size: 20px;
+}
